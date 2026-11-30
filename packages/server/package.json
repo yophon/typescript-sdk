@@ -50,6 +50,16 @@
                 "default": "./dist/ext/skills/index.cjs"
             }
         },
+        "./ext/live": {
+            "import": {
+                "types": "./dist/ext/live/index.d.mts",
+                "default": "./dist/ext/live/index.mjs"
+            },
+            "require": {
+                "types": "./dist/ext/live/index.d.cts",
+                "default": "./dist/ext/live/index.cjs"
+            }
+        },
         "./ext/skills/node": {
             "import": {
                 "types": "./dist/ext/skills/node.d.mts",

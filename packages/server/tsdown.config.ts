@@ -11,7 +11,8 @@ export default defineConfig({
         'src/validators/ajv.ts',
         'src/validators/cfWorker.ts',
         'src/ext/skills/index.ts',
-        'src/ext/skills/node.ts'
+        'src/ext/skills/node.ts',
+        'src/ext/live/index.ts'
     ],
     format: ['esm', 'cjs'],
     fixedExtension: true,
